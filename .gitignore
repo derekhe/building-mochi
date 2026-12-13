@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+draft.blend
+test[0-9]*.png
+preview[0-9]*.jpg
+*.log
+*.zip
